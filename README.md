@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3200&pause=900&color=2F9E8F&center=true&vCenter=true&width=520&lines=Hola%2C+soy+Leslie+%3A%29;Datos+%C2%B7+BI+%C2%B7+IA+%C2%B7+Automatizaci%C3%B3n" alt="Hola, soy Leslie" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3200&pause=900&color=2F9E8F&center=true&vCenter=true&width=760&lines=Hola%2C+soy+Leslie+%3A%29;Datos+%C2%B7+BI+%C2%B7+IA+%C2%B7+Automatizaci%C3%B3n" alt="Hola, soy Leslie" />
 
 **Análisis de datos · Business Intelligence · IA aplicada · Automatización**
 
@@ -97,8 +97,10 @@ Trabajo con datos abiertos del Estado peruano y de e-commerce: los limpio, los m
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=LeslieDCh&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2F9E8F&icon_color=8CC152&text_color=c9d1d9&locale=es&include_all_commits=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=LeslieDCh&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2F9E8F&icon_color=8CC152&text_color=c9d1d9&locale=es" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeslieDCh&layout=compact&hide_border=true&bg_color=0d1117&title_color=2F9E8F&text_color=c9d1d9&locale=es&langs_count=8" />
+<br/>
+<img src="https://streak-stats.demolab.com?user=LeslieDCh&hide_border=true&background=0d1117&ring=2F9E8F&fire=8CC152&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=2F9E8F&sideLabels=8CA2A1&dates=8CA2A1&stroke=30363d&locale=es" />
 
 </div>
 
