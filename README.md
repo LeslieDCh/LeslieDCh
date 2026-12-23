@@ -7,7 +7,8 @@
 *Convierto datos públicos en tableros, modelos y flujos que responden preguntas reales.*
 
 <a href="https://github.com/LeslieDCh"><img src="https://img.shields.io/badge/GitHub-LeslieDCh-0F3B3A?style=flat-square&logo=github&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/Perú-UNMSM-2F9E8F?style=flat-square" />
+<img src="https://img.shields.io/badge/Lima,_Perú-UNMSM-2F9E8F?style=flat-square" />
+<img src="https://img.shields.io/badge/Ingeniería_de_Software-9.º_ciclo-185553?style=flat-square" />
 <img src="https://komarev.com/ghpvc/?username=LeslieDCh&label=Visitas&color=8CC152&style=flat-square" />
 
 </div>
@@ -16,9 +17,11 @@
 
 ```yaml
 nombre: Leslie Díaz
+ciudad: Lima, Perú
+carrera: Ingeniería de Software · 9.º ciclo
 universidad: Universidad Nacional Mayor de San Marcos
 enfoque: Datos · BI · IA aplicada · Automatización
-busco: Prácticas preprofesionales
+busco: Prácticas preprofesionales en datos, procesos, automatización e IA
 me_gusta: Que cada cifra de un reporte se pueda verificar
 ```
 
@@ -39,23 +42,54 @@ Trabajo con datos abiertos del Estado peruano y de e-commerce: los limpio, los m
 
 <div align="center">
 
-**Datos e IA**
+**📈 Análisis de datos y BI**
 
-<img src="https://skillicons.dev/icons?i=py,sqlite,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,postgres,mysql&theme=dark" />
 <br/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" />
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" />
 <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" />
 
-**Automatización y desarrollo**
+**🤖 Machine Learning e IA**
 
-<img src="https://skillicons.dev/icons?i=fastapi,js,react,vite,html,css,java,spring,docker,git,github,githubactions,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=dark" />
 <br/>
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/RAG-0F3B3A?style=for-the-badge" />
+
+**⚙️ Automatización y procesos**
+
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white" />
+<img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white" />
+<img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" />
+<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" />
+<img src="https://img.shields.io/badge/BPMN_%C2%B7_Bizagi-0F6CBD?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
+<img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" />
+
+**☁️ Datos en la nube y despliegue**
+
+<img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,git,githubactions&theme=dark" />
+<br/>
+<img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
+
+**💻 Desarrollo**
+
+<img src="https://skillicons.dev/icons?i=fastapi,react,js,java,spring,vscode&theme=dark" />
 
 </div>
 
